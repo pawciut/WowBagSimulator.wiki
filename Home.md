@@ -14,7 +14,7 @@ Ikonki:
 ![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_20.jpg) Torba 4 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_20.jpg
 
 
-![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_26.jpg) Torba 5 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_26.jpg
+![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_26_spellfire.jpg) Torba 5 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_26_spellfire.jpg
 
 <HR>
 ![](http://wow.zamimg.com/images/wow/icons/large/inv_sword_04.jpg) Miecz - http://wow.zamimg.com/images/wow/icons/large/inv_sword_04.jpg 
