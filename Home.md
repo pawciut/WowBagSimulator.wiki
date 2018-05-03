@@ -3,6 +3,20 @@ Welcome to the WowBagSimulator wiki!
 
 Ikonki:
 
+![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_09_green.jpg) Torba 1 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_09_green.jpg
+
+![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_07.jpg) Torba 2 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_07.jpg
+
+
+![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_05.jpg) Torba 3 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_05.jpg
+
+
+![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_20.jpg) Torba 4 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_20.jpg
+
+
+![](http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_26.jpg) Torba 5 - http://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_26.jpg
+
+<HR>
 ![](http://wow.zamimg.com/images/wow/icons/large/inv_sword_04.jpg) Miecz - http://wow.zamimg.com/images/wow/icons/large/inv_sword_04.jpg 
 
 ![](http://wow.zamimg.com/images/wow/icons/large/inv_axe_19.jpg) Topór - http://wow.zamimg.com/images/wow/icons/large/inv_axe_19.jpg
